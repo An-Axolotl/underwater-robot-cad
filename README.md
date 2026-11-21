@@ -49,4 +49,4 @@ These vendor models are included so the assembly opens complete. They belong to 
 
 ## License
 
-My original CAD and images are licensed under [CC BY 4.0](LICENSE). You're free to use, modify and share them, including commercially, as long as you give credit. The third-party parts listed above keep their manufacturers' terms.
+My original CAD and images are dedicated to the public domain under [CC0 1.0](LICENSE). Use, modify and share them however you like, no credit required, though a link back is appreciated. The third-party parts listed above are **not** covered by CC0 and keep their manufacturers' terms.
