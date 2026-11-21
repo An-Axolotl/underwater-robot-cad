@@ -2,6 +2,8 @@
 
 ![Crush underwater robot: front view showing the wide camera window, and side view showing the thrusters](images/crush_grid.png)
 
+<p align="center"><img src="images/crush_cad_orbit.gif" alt="Orbiting the Crush CAD model in SolidWorks" width="640"></p>
+
 Full SolidWorks CAD for **Crush**, a compact autonomous underwater robot I designed. This work was originally done for my former underwater robotics team, [MuddSub](https://www.muddsub.org/), at Harvey Mudd College.
 
 Crush was the team's experimental research platform, built alongside the original robot, Alfie. Compared to Alfie it is:
