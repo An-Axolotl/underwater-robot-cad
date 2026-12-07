@@ -4,11 +4,6 @@
 
 <p align="center"><img src="images/crush_cad_orbit.gif" alt="Orbiting the Crush CAD model in SolidWorks" width="640"></p>
 
-<p align="center">
-  <img src="images/crush_swim_concept.gif" alt="Concept animation: the Crush CAD render gliding through an underwater scene" width="640">
-  <br><sub>Concept animation made from the CAD render, not real footage. Regenerate with <code>python3 tools/make_swim_gif.py</code>.</sub>
-</p>
-
 Full SolidWorks CAD for **Crush**, a compact autonomous underwater robot I solo designed (and take all responsibility for some poor CAD decisions). This work was originally done to be used by my former underwater robotics team, [MuddSub](https://www.muddsub.org/), at Harvey Mudd College.
 
 Crush was the team's experimental research platform, built alongside the original robot, Alfie. Compared to Alfie it is:
