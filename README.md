@@ -4,22 +4,20 @@
 
 <p align="center"><img src="images/crush_cad_orbit.gif" alt="Orbiting the Crush CAD model in SolidWorks" width="640"></p>
 
-Full SolidWorks CAD for **Crush**, a compact autonomous underwater robot I solo designed (and take all responsibility for some poor CAD decisions). This work was originally done to be used by my former underwater robotics team, [MuddSub](https://www.muddsub.org/), at Harvey Mudd College.
+SolidWorks CAD for **Crush**, a compact autonomous underwater vehicle I designed for [MuddSub](https://www.muddsub.org/), Harvey Mudd College's RoboSub team. Crush was the team's experimental platform, built alongside its main robot, Alfie.
 
-Crush was the team's experimental research platform, built alongside the original robot, Alfie. Compared to Alfie it is:
-
-- **About half the size**, so it's safer in pool tests and more agile in tight spaces.
-- **Built for vision**, with two wide windows that take stereo cameras (a ZED 2 is in the assembly) for visual sensor fusion and SLAM.
-- **Light**: a shelled-out aluminum body with 3D-printed carbon fiber sensor and motor mounts.
-- **Ducted Blue Robotics T200 thrusters** in horizontal and vertical motor assemblies.
+- About half the size of Alfie, for safer pool tests and tighter maneuvering
+- Two wide windows for stereo cameras (ZED 2), for visual sensor fusion and SLAM
+- Shelled-out aluminum hull with 3D-printed carbon-fiber sensor and motor mounts
+- Ducted Blue Robotics T200 thrusters in horizontal and vertical assemblies
 
 ## Opening the CAD
 
-Open `cad/CR-A-0001-Crush.SLDASM` in SolidWorks. It's the top-level assembly, and every part and subassembly sits in the same `cad/` folder, so references resolve automatically. For other CAD tools, open the assembly in SolidWorks and export it to STEP.
+Open `cad/CR-A-0001-Crush.SLDASM` in SolidWorks. All parts and subassemblies are in `cad/`, so references resolve automatically. To use another CAD tool, export the assembly to STEP from SolidWorks.
 
 ## Files
 
-Part numbers follow the team convention: `CR-A` = assembly, `CR-SA` = subassembly, `CR-P` = part.
+Part numbers: `CR-A` assembly, `CR-SA` subassembly, `CR-P` part.
 
 | File | What it is |
 |---|---|
@@ -38,7 +36,7 @@ Part numbers follow the team convention: `CR-A` = assembly, `CR-SA` = subassembl
 
 ### Third-party parts
 
-These vendor models are included so the assembly opens complete. They belong to their manufacturers and are **not** covered by this repo's license:
+Vendor models are included so the assembly opens complete. They belong to their manufacturers and are not covered by this repository's license.
 
 | File | Part | Source |
 |---|---|---|
@@ -49,4 +47,4 @@ These vendor models are included so the assembly opens complete. They belong to 
 
 ## License
 
-My original CAD and images are dedicated to the public domain under [CC0 1.0](LICENSE). Use, modify and share them however you like, no credit required, though a link back is appreciated. The third-party parts listed above are **not** covered by CC0 and keep their manufacturers' terms.
+My CAD and images are released under [CC0 1.0](LICENSE). The third-party parts above keep their manufacturers' terms.
